@@ -43,3 +43,6 @@ build/
 *.db
 !ehthumbs.db
 !Thumbs.db
+
+# Instruções locais para o Claude Code
+CLAUDE.md
