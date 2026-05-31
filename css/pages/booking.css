@@ -159,6 +159,88 @@
 
 .class-limit-bar__fill--full { background: var(--color-error); }
 
+/* ── Reviews list (all reviews, visible to everyone) ─────── */
+.selection-strip__all-reviews {
+  grid-column: 1 / -1;
+  padding: var(--space-6) var(--space-8);
+  border-top: var(--border-thin);
+  background: var(--color-surface-trans-84);
+}
+
+.selection-strip__all-reviews .eyebrow {
+  margin-bottom: var(--space-5);
+}
+
+.reviews-empty {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.review-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-3);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.review-item {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  padding: var(--space-4) var(--space-5);
+  background: var(--color-bg);
+  border: var(--border-thin);
+  border-radius: var(--radius-lg);
+}
+
+.review-item__avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-circle);
+  object-fit: cover;
+  flex-shrink: 0;
+  border: var(--border-thin);
+}
+
+.review-item__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.review-item__header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.review-item__header strong {
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-dark);
+}
+
+.review-item__stars {
+  display: flex;
+  gap: 1px;
+  font-size: var(--text-sm);
+  line-height: 1;
+}
+
+.star--filled { color: var(--color-warning); }
+.star--empty  { color: var(--color-surface-hover); }
+
+.review-item p {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: var(--line-height-copy);
+  margin: 0;
+}
+
 /* ── Review form ──────────────────────────────────────────── */
 .selection-strip__review {
   grid-column: 1 / -1;
@@ -282,6 +364,8 @@
   .selection-strip { grid-template-columns: var(--grid-fluid-track); }
   .selection-strip__meta,
   .selection-strip__coach { border-left: none; border-top: var(--border-thin); }
+  .selection-strip__all-reviews,
+  .selection-strip__review { padding: var(--space-5) var(--space-6); }
 }
 
 @media (max-width: 860px) {
