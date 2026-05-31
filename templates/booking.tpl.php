@@ -204,13 +204,13 @@ function drawSelectedClassCoach(ClassSession $s): void
 function drawSelectedClassReviews(array $classReviews): void
 { ?>
     <aside class="selection-strip__all-reviews">
-        <p class="eyebrow">Reviews</p>
+        <h2 class="card__title reviews-section-title">Reviews</h2>
         <?php if (empty($classReviews)): ?>
             <p class="reviews-empty">No reviews yet for this class.</p>
         <?php else: ?>
             <ul class="review-list">
                 <?php foreach ($classReviews as $review): ?>
-                    <li class="review-item">
+                    <li class="review-item card">
                         <?php
                         $rPhotoFile = $review['reviewer_photo'];
                         $rPhoto = ($rPhotoFile !== null && file_exists(__DIR__ . '/../assets/' . $rPhotoFile))
@@ -241,7 +241,7 @@ function drawSelectedClassReviews(array $classReviews): void
 function drawSelectedClassReviewForm(ClassSession $s, ?array $existingReview, string $csrf): void
 { ?>
     <div class="selection-strip__review" id="review-section">
-        <p class="eyebrow">Your review</p>
+        <h2 class="card__title reviews-section-title">Your review</h2>
         <?php if ($existingReview !== null): ?>
             <p class="review-saved-note">You rated this class <?= e($existingReview['rating']) ?>/5. Update below.</p>
         <?php endif; ?>

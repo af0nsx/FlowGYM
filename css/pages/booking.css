@@ -164,12 +164,9 @@
   grid-column: 1 / -1;
   padding: var(--space-6) var(--space-8);
   border-top: var(--border-thin);
-  background: var(--color-surface-trans-84);
 }
 
-.selection-strip__all-reviews .eyebrow {
-  margin-bottom: var(--space-5);
-}
+.reviews-section-title { margin-bottom: var(--space-5); }
 
 .reviews-empty {
   font-size: var(--text-sm);
@@ -185,13 +182,12 @@
   margin: 0;
 }
 
+/* uses .card — only overrides layout and padding */
 .review-item {
   display: flex;
   gap: var(--space-3);
   align-items: flex-start;
   padding: var(--space-4) var(--space-5);
-  background: var(--color-bg);
-  border: var(--border-thin);
   border-radius: var(--radius-lg);
 }
 
@@ -221,7 +217,6 @@
 .review-item__header strong {
   font-size: var(--text-sm);
   font-weight: var(--font-weight-semibold);
-  color: var(--color-dark);
 }
 
 .review-item__stars {
@@ -248,7 +243,7 @@
   border-top: var(--border-thin);
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--space-5);
 }
 
 .review-form {
