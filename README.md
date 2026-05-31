@@ -54,3 +54,4 @@
 - miguel.f/password123 (member)
 - sofia.m/password123 (member)
 - tiago.l/password123 (member)
+
